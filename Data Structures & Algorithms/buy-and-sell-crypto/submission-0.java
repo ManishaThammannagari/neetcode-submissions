@@ -1,0 +1,17 @@
+class Solution {
+    public int maxProfit(int[] prices) {
+        int maxProfit=-999;
+        for(int i=0;i<prices.length-1;i++){
+            for(int j=i+1;j<prices.length;j++){
+                int profit=prices[j]-prices[i];
+                if(profit>0 && profit>maxProfit){
+                    maxProfit=profit;
+                }
+
+            }
+        }
+        if(maxProfit==-999)
+        return 0;
+      return maxProfit;  
+    }
+}
